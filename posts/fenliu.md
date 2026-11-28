@@ -82,9 +82,6 @@ Umami，用于在网站插入一个JS来进行访客统计以及展示访客信�
 ![](/img/fenliu-fenliu-15.webp)
 ## 成果展示
 
-#### 博客本体
-
-![](img/https___blogacoforkcom__多地区多线路HTTP测速(1).webp)
 #### Umami
 ![](/img/fenliu-https___umamiacoforkcom__多地区多线路HTTP测速.webp)
 #### 随机图
