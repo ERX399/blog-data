@@ -6,7 +6,7 @@
 
 _✨ 博客文章数据源 · 自动构建 ✨_
 
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![License](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![GitHub](https://img.shields.io/badge/作者-ERX399-blue)](https://github.com/ERX399)
 
 </div>
@@ -16,4 +16,4 @@ _✨ 博客文章数据源 · 自动构建 ✨_
 
 ## 许可证
 
-[MIT](LICENSE)
+[MITNC-1.0（MIT + NO CLAUDE）](LICENSE)
