@@ -6,11 +6,50 @@
     <link>https://blog.520pro.top/</link>
     <description>《夏之》是一个专注于IT/互联网技术分享与实践的个人技术博客，在这里你可以找到众多前沿技术的分享与实践经验。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 08 Aug 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 00:00:00 GMT</lastBuildDate>
     <generator>generate-posts.js (Eleventy CMS)</generator>
     <atom:link href="https://blog.520pro.top/posts/rss.xml" rel="self" type="application/rss+xml"/>
     <managingEditor>e.r.x399@gmail.com (夏之)</managingEditor>
     <webMaster>e.r.x399@gmail.com (夏之)</webMaster>
+    <item>
+      <title>微软的通行密钥，就是巨啥比的东西</title>
+      <link>https://blog.520pro.top/posts/microsoft-passkey-rant</link>
+      <guid isPermaLink="true">https://blog.520pro.top/posts/microsoft-passkey-rant</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description>凌晨三点想登个微软账号，被通行密钥按在登录页上转到怀疑人生；先有鸡还是先有蛋，微软自己去问鸡</description>
+      <content:encoded><![CDATA[<p>凌晨三点想登个微软账号，被通行密钥按在登录页上转到怀疑人生；先有鸡还是先有蛋，微软自己去问鸡</p><blockquote>
+<p>[!CAUTION] 本文使用 DeepSeek-V4.1-Flash 二编</p>
+</blockquote>
+<h2>事情经过</h2>
+<p>凌晨三点，我就想登个微软账号</p>
+<p>输完邮箱，它直接甩我一句「正在使用通行密钥登录…」，底下还跟着行小字：「设备正在打开安全窗口 请按照说明完成登录」</p>
+<p>然后就开始转圈，「正在验证…」</p>
+<p>我手机就捧在手里，安全窗口呢？谁的安全窗口？</p>
+<p>03:02 截的图，03:08 我在群里骂，它还在验证</p>
+<p>验证什么呢，我到今天都不知道</p>
+<p>我想用密码，行不行？</p>
+<p>点「登录选项」，它让我验证；验证方式，通行密钥；用通行密钥，先过这个页面；过这个页面，等设备打开安全窗口；安全窗口怎么开——微软没说</p>
+<p>鸡生蛋蛋生鸡，凌晨三点的微软登录页给我上哲学课</p>
+<h2>我去查了下这玩意到底在干嘛</h2>
+<p>通行密钥这东西，说起来一点都不复杂：密码不要了，账号的钥匙存在手机里，登录的时候网站出一道题，手机拿私钥签一下，按个指纹就进去了</p>
+<p>防钓鱼，防撞库，道理我都懂</p>
+<p>坏就坏在「手机签一下」这一步</p>
+<p>网站只管把请求扔出去，接活的是系统里的凭据管理器，安卓上这活要么 Google 那套来干，要么浏览器自己干</p>
+<p>国内这些没 GMS 的手机，ROM 又是各家魔改的，哪一环没人接，请求就进了黑洞</p>
+<p>而微软这边是真的稳：不报错，不超时，不给任何提示，就搁那转圈</p>
+<p>转圈这块微软是有耐心的，比我对它有耐心多了</p>
+<p>你哪怕给我弹一个「此设备无法使用通行密钥」呢？没有，就是转</p>
+<p>后来我翻了一圈，跟我一样的人还不少</p>
+<p>有人被锁在自己账号外面，进去想把这个通行密钥删了，结果提示「无法删除，因为需要登录此设备」</p>
+<p>登录要用它，删它也要用它，好一个完美闭环</p>
+<h2>行吧</h2>
+<p>技术没毛病，密码是该死</p>
+<p>但你把别的路全堵死，只留一扇随时装死的门，进不去的时候连句人话都不给，那你就是个巨啥比的东西</p>
+<p>至少今晚，我和这个登录页，只能活一个</p>
+<p>今天是2026/12/29的凌晨01:40:00ta还在我的后台转，微软你赢了</p>
+]]></content:encoded>
+      <category>吐槽</category>
+    </item>
     <item>
       <title>从零在您的Windows、Linux和Android设备上使用WARP（Cloudflare IP）游览互联网</title>
       <link>https://blog.520pro.top/posts/warp</link>

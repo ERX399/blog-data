@@ -1,9 +1,20 @@
 {
   "page": 4,
   "perPage": 30,
-  "total": 161,
+  "total": 162,
   "pageCount": 6,
   "posts": [
+    {
+      "slug": "static-web",
+      "title": "N款CDN/静态托管服务商的优缺点比较",
+      "description": "Serverless服务有很多，静态托管就是重中之重，来看看谁最稳定快速",
+      "published": "2025-07-13",
+      "image": "https://blog-data.520pro.top/img/static-web-da8b7a38-7247-43af-b272-f012f2dd024d.webp",
+      "pinned": false,
+      "draft": false,
+      "hide": false,
+      "tags": []
+    },
     {
       "slug": "cfpage-redirect",
       "title": "利用Cloudflare Page提供的重定向功能实现无损耗、不限数量的静态重定向！",
@@ -318,17 +329,6 @@
       "description": "阿里云云函数 FC是一个弹性的计算平台，可托管多种服务。搭配AList的前后端分离部署，实现比VPS更低的价格，得到更好的体验",
       "published": "2025-01-12",
       "image": "https://blog-data.520pro.top/img/alist-for-aliyun-47518d4403328a0fcb716f0e06fc7f608e6c65b7.webp",
-      "pinned": false,
-      "draft": false,
-      "hide": false,
-      "tags": []
-    },
-    {
-      "slug": "asf",
-      "title": "使用ArchiSteamFarm进行Steam自动挂卡",
-      "description": "ArchiSteamFarm是一个Steam自动挂卡工具，它可以自动识别哪些游戏没有挂卡并且自动挂卡，高效率获得Steam集换式卡牌",
-      "published": "2024-12-17",
-      "image": "https://blog-data.520pro.top/img/asf-QmPEHve8DdVZdwxAZ26BPgbc6cDCBaKC76VVijqVoMBY2k.webp",
       "pinned": false,
       "draft": false,
       "hide": false,

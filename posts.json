@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-09T03:05:23.015Z",
+  "generatedAt": "2026-12-28T18:01:52.131Z",
   "perPage": 30,
-  "total": 161,
+  "total": 162,
   "pageCount": 6,
   "posts": [
     {
@@ -14,6 +14,19 @@
       "draft": false,
       "hide": false,
       "tags": []
+    },
+    {
+      "slug": "microsoft-passkey-rant",
+      "title": "微软的通行密钥，就是巨啥比的东西",
+      "description": "凌晨三点想登个微软账号，被通行密钥按在登录页上转到怀疑人生；先有鸡还是先有蛋，微软自己去问鸡",
+      "published": "2026-12-28",
+      "image": null,
+      "pinned": false,
+      "draft": false,
+      "hide": false,
+      "tags": [
+        "吐槽"
+      ]
     },
     {
       "slug": "warp",

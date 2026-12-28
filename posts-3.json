@@ -1,9 +1,20 @@
 {
   "page": 3,
   "perPage": 30,
-  "total": 161,
+  "total": 162,
   "pageCount": 6,
   "posts": [
+    {
+      "slug": "vercel-redirects",
+      "title": "配置 Vercel.json 以支持服务器级别的重定向",
+      "description": "如果你的站点（无论静态/动态）正在使用Vercel，则配置重定向是一件非常轻松的事情",
+      "published": "2025-09-01",
+      "image": null,
+      "pinned": false,
+      "draft": false,
+      "hide": false,
+      "tags": []
+    },
     {
       "slug": "cyberduck",
       "title": "Cyberduck - 简洁好用的S3文件浏览器",
@@ -318,17 +329,6 @@
       "description": "本来是不想写这种看起来就很简单的项目的，奈何群u苦苦哀求，只好实现",
       "published": "2025-07-13",
       "image": "https://blog-data.520pro.top/img/sixqi-py-d359734c-1415-4ebc-8caf-4d807282fad6.webp",
-      "pinned": false,
-      "draft": false,
-      "hide": false,
-      "tags": []
-    },
-    {
-      "slug": "static-web",
-      "title": "N款CDN/静态托管服务商的优缺点比较",
-      "description": "Serverless服务有很多，静态托管就是重中之重，来看看谁最稳定快速",
-      "published": "2025-07-13",
-      "image": "https://blog-data.520pro.top/img/static-web-da8b7a38-7247-43af-b272-f012f2dd024d.webp",
       "pinned": false,
       "draft": false,
       "hide": false,
