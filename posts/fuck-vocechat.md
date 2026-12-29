@@ -9,7 +9,7 @@ draft: false
 
 ## 前因
 
-可以直接看 [记录被voce.chat坑了350 - 屮蛋Blog](https://info.php.afo.im/index.php/archives/12/)
+当时被坑的经过可以看《记录被voce.chat坑了350 - 屮蛋Blog》（原文链接已失效）
 
 ## 正版激活的原理？
 

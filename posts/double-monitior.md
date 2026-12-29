@@ -16,7 +16,7 @@ coverImage: /img/double-monitior-double-monitior.webp
 > 视频： https://www.bilibili.com/video/BV14dqwBVEa5/
 
 比如说我的博客
-[https://blog.acofork.com](https://blog.acofork.com)
+~~https://blog.acofork.com~~
 
 它在国外的节点是 **Cloudflare Page** ，而在国内的节点是 **阿里云 ESA Pages/EdgeOne Pages** 
 
@@ -25,10 +25,10 @@ coverImage: /img/double-monitior-double-monitior.webp
 对于大厂的监控，我们不必做防护，但对于你自托管的监控，推荐套 **Cloudflare Tunnel** ，防止被DDoS
 
 国内监控：
-[https://kuma.520pro.top](https://kuma.520pro.top)
+~~https://kuma.520pro.top~~
 
 海外监控：
-[https://vps.520pro.top](https://vps.520pro.top)
+~~https://vps.520pro.top~~
 
 ## 进阶：利用自定义HTTP请求头Host字段实现单节点分流域名的监控
 
@@ -60,4 +60,4 @@ CDN上托管了那么多的网站，那它是如何识别每个用户需要访�
 ![](/img/double-monitior-http-header-host-2.webp)
 
 ## Demo
-[https://status.acofork.com](https://status.acofork.com)
+~~https://status.acofork.com~~

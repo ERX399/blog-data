@@ -11,7 +11,7 @@ coverImage: /img/cfvideo-cfvideo.png
 
 ## 引言
 
-你可能看过 [这一期文章](/posts/jkw/) ，在该文章中，我们嵌入了一个视频，并且是由Cloudflare“原生”提供的，你是否想知道这是怎么做到的？
+你可能见过把视频直接托管在 Cloudflare Pages 上并嵌进网页的做法，你是否想知道这是怎么做到的？
 
 ## 原理
 
@@ -37,7 +37,7 @@ coverImage: /img/cfvideo-cfvideo.png
 
 ## 实操
 
-接下来，我就以刚才提到的文章中的视频的源文件举例，可以看到，它是一个AV1编码的MP4，并且有1GB之大
+接下来，我就以一个AV1编码的MP4视频举例，它有1GB之大
 
 ![](/img/cfvideo-cfvideo-1.png)
 
@@ -78,7 +78,7 @@ ffmpeg -i 0.mp4 -map 0 -c copy -f dash -seg_duration 4 -use_template 1 -use_time
 ```html
 <video  
 data-dashjs-player  
-src="https://f.520pro.top/jkw/manifest.mpd"  
+src="https://你的域名/manifest.mpd"  
 controls  
 autoplay>  
 </video>

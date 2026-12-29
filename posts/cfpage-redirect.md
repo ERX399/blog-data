@@ -10,7 +10,7 @@ coverImage: /img/cfpage-redirect-530d7a11-c9ea-45ed-905a-1e3965f3e3b3.webp
 
 ## 快速上手！
 
-直接 Fork我的 [仓库](https://github.com/afoim/Redirect_Group) 。
+在 GitHub 新建一个仓库，里面放一个 `_redirects` 文件（写法见 [Cloudflare Pages 重定向文档](https://developers.cloudflare.com/pages/configuration/redirects/)）
 
 接着将该仓库连接到Cloudflare部署Worker或Page，然后绑定你的域名
 
