@@ -1,31 +1,9 @@
 {
   "page": 1,
   "perPage": 30,
-  "total": 162,
+  "total": 156,
   "pageCount": 6,
   "posts": [
-    {
-      "slug": "win11-native-nvme",
-      "title": "一行命令拉爆你的Win11硬盘4K随机性能！",
-      "description": "你知道吗？其实Windows一直都在让NVMe硬盘以兼容模式跑！",
-      "published": "2026-02-26",
-      "image": "https://blog-data.520pro.top/img/win11-native-nvme-win11-native-nvme.png",
-      "pinned": false,
-      "draft": false,
-      "hide": false,
-      "tags": []
-    },
-    {
-      "slug": "jkw",
-      "title": "极客湾手机大横评补档",
-      "description": "大手来了，我说大手来了你尔朵隆吗",
-      "published": "2026-02-25",
-      "image": "https://blog-data.520pro.top/img/jkw-jkw.png",
-      "pinned": false,
-      "draft": false,
-      "hide": false,
-      "tags": []
-    },
     {
       "slug": "bitwarden-com",
       "title": "魔幻嫁接！免费用上完全体的Bitwarden！",
@@ -329,6 +307,28 @@
       "description": "出门在外时，身边未必没有电脑，但真正熟悉、完整的工作环境往往还是家里的那台主机。因此，如何高效远程访问自家电脑，就成了一个很实际的问题。",
       "published": "2025-11-24",
       "image": "https://blog-data.520pro.top/img/remote-9207_112_29_106_130_rx7fsq.webp",
+      "pinned": false,
+      "draft": false,
+      "hide": false,
+      "tags": []
+    },
+    {
+      "slug": "win11-to-win10",
+      "title": "Win11保留数据无损降级Win10！",
+      "description": "我真的受够了Win11那黏黏的感觉了，什么？能降级？还是官方手段？还能保留数据？？?",
+      "published": "2025-11-23",
+      "image": "https://blog-data.520pro.top/img/win11-to-win10-win11-to-win10.webp",
+      "pinned": false,
+      "draft": false,
+      "hide": false,
+      "tags": []
+    },
+    {
+      "slug": "swup-js",
+      "title": "解决困扰我多时的JS重复请求问题",
+      "description": "这篇文章记录了博客在接入动态访问量统计后，因 Swup 处理不当而产生重复请求的问题，以及最终的排查与修复过程",
+      "published": "2025-11-18",
+      "image": "https://blog-data.520pro.top/img/swup-js-swup-js.webp",
       "pinned": false,
       "draft": false,
       "hide": false,

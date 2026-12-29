@@ -1,42 +1,9 @@
 {
   "page": 3,
   "perPage": 30,
-  "total": 162,
+  "total": 156,
   "pageCount": 6,
   "posts": [
-    {
-      "slug": "vercel-redirects",
-      "title": "配置 Vercel.json 以支持服务器级别的重定向",
-      "description": "如果你的站点（无论静态/动态）正在使用Vercel，则配置重定向是一件非常轻松的事情",
-      "published": "2025-09-01",
-      "image": null,
-      "pinned": false,
-      "draft": false,
-      "hide": false,
-      "tags": []
-    },
-    {
-      "slug": "cyberduck",
-      "title": "Cyberduck - 简洁好用的S3文件浏览器",
-      "description": "对象存储是一个非常好用的东西，但是要如何方便的上传文件呢？",
-      "published": "2025-08-30",
-      "image": null,
-      "pinned": false,
-      "draft": false,
-      "hide": false,
-      "tags": []
-    },
-    {
-      "slug": "translations-betterstack",
-      "title": "我给BetterStack的状态页面汉化了",
-      "description": "闲着没事打开 BetterStack 的状态页面时，我发现里面一会儿中文、一会儿英文，索性就把它整体汉化了一遍。",
-      "published": "2025-08-28",
-      "image": null,
-      "pinned": false,
-      "draft": false,
-      "hide": false,
-      "tags": []
-    },
     {
       "slug": "umami-local-2-render",
       "title": "记录迁移Umami，从本地到云",
@@ -192,17 +159,6 @@
       "tags": []
     },
     {
-      "slug": "hideimg",
-      "title": "平平无奇的一张图，拉高曝光就能显现另一张图？",
-      "description": "教你制作自己的“光棱坦克”！",
-      "published": "2025-08-03",
-      "image": null,
-      "pinned": false,
-      "draft": false,
-      "hide": false,
-      "tags": []
-    },
-    {
       "slug": "proxy-tgweb",
       "title": "大陆直连TG Web？触手可及！",
       "description": "TG Web采用前后端分离，前端可以部署到静态托管平台，而后端可以用各种服务反代",
@@ -218,17 +174,6 @@
       "title": "QQ微信不够私密？自建自己的聊天服务器！",
       "description": "通过自建Synapse，用户可以通过Element等软件来直接在你的服务器上聊天",
       "published": "2025-08-01",
-      "image": null,
-      "pinned": false,
-      "draft": false,
-      "hide": false,
-      "tags": []
-    },
-    {
-      "slug": "eo-function",
-      "title": "对标CF Worker？拿EdgeOne边缘函数做一个随机图API！",
-      "description": "很早就知道EdgeOne边缘函数，一直都没来得及体验，今天上手后发现它真的很强大",
-      "published": "2025-07-31",
       "image": null,
       "pinned": false,
       "draft": false,
@@ -329,6 +274,61 @@
       "description": "本来是不想写这种看起来就很简单的项目的，奈何群u苦苦哀求，只好实现",
       "published": "2025-07-13",
       "image": "https://blog-data.520pro.top/img/sixqi-py-d359734c-1415-4ebc-8caf-4d807282fad6.webp",
+      "pinned": false,
+      "draft": false,
+      "hide": false,
+      "tags": []
+    },
+    {
+      "slug": "static-web",
+      "title": "N款CDN/静态托管服务商的优缺点比较",
+      "description": "Serverless服务有很多，静态托管就是重中之重，来看看谁最稳定快速",
+      "published": "2025-07-13",
+      "image": "https://blog-data.520pro.top/img/static-web-da8b7a38-7247-43af-b272-f012f2dd024d.webp",
+      "pinned": false,
+      "draft": false,
+      "hide": false,
+      "tags": []
+    },
+    {
+      "slug": "cfpage-redirect",
+      "title": "利用Cloudflare Page提供的重定向功能实现无损耗、不限数量的静态重定向！",
+      "description": "Cloudflare的重定向规则非常强大，但是如果直接使用重定向规则创建批量重定向会消耗很多的配额",
+      "published": "2025-07-12",
+      "image": "https://blog-data.520pro.top/img/cfpage-redirect-530d7a11-c9ea-45ed-905a-1e3965f3e3b3.webp",
+      "pinned": false,
+      "draft": false,
+      "hide": false,
+      "tags": []
+    },
+    {
+      "slug": "vercel-deny",
+      "title": "配置Vercel让ITDog测试全部403！",
+      "description": "很讨厌别人用ITDog等拨测服务疯狂测试你的站点？拒绝他们！",
+      "published": "2025-07-09",
+      "image": "https://blog-data.520pro.top/img/vercel-deny-d81562f3-8efb-45f3-8dd1-72cb9c032bc2.webp",
+      "pinned": false,
+      "draft": false,
+      "hide": false,
+      "tags": []
+    },
+    {
+      "slug": "umami",
+      "title": "让你的网站对接高级的Umami统计！",
+      "description": "Umami是一个站点统计服务，只需要插入一行js即可获得高效，易读，可观察性的站点统计！",
+      "published": "2025-07-05",
+      "image": "https://blog-data.520pro.top/img/umami-6eedb10a-08d3-4268-8caf-370bc093a668.webp",
+      "pinned": false,
+      "draft": false,
+      "hide": false,
+      "tags": []
+    },
+    {
+      "slug": "secbit",
+      "title": "测评一下SecBit MCDN HK区域的质量",
+      "description": "在我哥们的帮助下也是成功通过我的博客拿到了Secbit的免费MCDN服务，再见EdgeOne（",
+      "published": "2025-07-01",
+      "image": "https://blog-data.520pro.top/img/secbit-8fd87117-9ab0-4ae5-b9b5-8202f47fbc0b.webp",
       "pinned": false,
       "draft": false,
       "hide": false,
